@@ -50,10 +50,10 @@ Bringing EA's 2012 Theme Park back to life with a server emulator and a modern A
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 [Surgeon Simulator 2 Private Server](https://github.com/AriCuteGirl/SurgeonSim2-Private-Server)
-Restoring co-op play to Surgeon Simulator 2 with a community-made private server.
+### 🍸 [Vodka Launcher](https://github.com/AriCuteGirl/vodka-launcher)
+A Roblox and Luduvo launcher for Linux: multi-account, game pages, private servers, friends and avatars.
 
-<sub>GAME REVIVAL · PC · CO-OP</sub>
+<sub>DESKTOP APP · LINUX + WINDOWS · TAURI</sub>
 
 </td>
 <td width="50%" valign="top">
