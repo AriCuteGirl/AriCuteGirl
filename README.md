@@ -8,7 +8,7 @@
 
 *just a silly transfem puppy somewhere in the wired.*
 
-she/her · linux enjoyer · professional tinkerer
+she/her · linux enjoyer · tinkering with stuff
 
 making little things, breaking bigger things,
 and giving forgotten games another chance at life.
