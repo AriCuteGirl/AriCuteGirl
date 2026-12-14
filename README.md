@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/BG.png" width="100%" alt="Silly Lain Puppy Girl." />
+  <img src="assets/lain.png" width="100%" alt="lain" />
 </p>
 
 <div align="center">
