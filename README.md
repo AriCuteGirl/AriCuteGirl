@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Ari — little projects, lots of heart. An original anime puppy girl coding beneath a sakura-filled midnight sky." />
+  <img src="assets/banner.png" width="100%" alt="Silly Lain Puppy Girl." />
 </p>
 
 <div align="center">
