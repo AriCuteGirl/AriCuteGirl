@@ -10,8 +10,8 @@
 
 she/her · linux enjoyer · tinkering with stuff
 
-making little things, breaking bigger things,
-and giving forgotten games another chance at life.
+making random stuff, hoping everything works,
+and trying to bring back life to old games or other things.
 
 [my projects](https://github.com/AriCuteGirl?tab=repositories) · [my activity](https://github.com/AriCuteGirl?tab=overview) · [things i like](https://github.com/AriCuteGirl?tab=stars)
 
@@ -21,25 +21,26 @@ and giving forgotten games another chance at life.
 
 ## ୨୧ a little about me
 
-haii, welcome to my little corner of the internet :3
+haii, welcome i see you have stumbled upon my profile :3
 
 i'm ari, a puppy girl who spends way too much time
 on her computer. i like making things, experimenting
 with linux, reviving old games and making everything
-a little cuter than it needs to be.
+a little bit fancier than it needs to be.
 
 i'm not a traditional programmer. i learn by experimenting,
 breaking things, using ai and figuring stuff out along the way.
 
 - currently living somewhere between the terminal and the wired.
 - probably customizing my desktop instead of sleeping.
+- staying awake instead of sleeping
 - obsessed with cozy interfaces and pastel colors.
 - making things because i think they're neat.
 - powered by curiosity, music and puppy energy.
 
 <br>
 
-## ♡ little things i've brought to life
+## ♡ things i revived
 
 <table>
 <tr>
@@ -57,7 +58,7 @@ at life through a custom client and python server emulator.
 
 ### [Theme Park EA Revival](https://github.com/AriCuteGirl/Theme-park-EA-Server)
 
-reopening the gates of ea's old theme park game,
+reopening the gates of old theme park game,
 one little server implementation at a time.
 
 <sub>game revival · android · server emulation</sub>
@@ -69,7 +70,7 @@ one little server implementation at a time.
 
 ### [Vodka Launcher](https://github.com/AriCuteGirl/vodka-launcher)
 
-a little home for roblox and luduvo, with accounts,
+a launcher for roblox and luduvo, with accounts,
 friends, avatars and private servers.
 
 <sub>linux + windows · desktop · tauri</sub>
@@ -101,7 +102,7 @@ with custom themes, an overlay and zerotier support.
 
 ### [Gravity Falls Umbriel Rice](https://github.com/AriCuteGirl/gravity-falls-umbriel-rice)
 
-a cozy linux desktop inspired by gravity falls,
+gravity falls my own rice, 
 with noctalia and soft catppuccin colors.
 
 <sub>linux · customization · shell</sub>
@@ -112,7 +113,7 @@ with noctalia and soft catppuccin colors.
 
 <p align="center">
   <a href="https://github.com/AriCuteGirl?tab=repositories">
-    peek inside the rest of my toy box ♡
+    peek inside the rest of my projects ♡
   </a>
 </p>
 
@@ -125,7 +126,7 @@ with noctalia and soft catppuccin colors.
 </p>
 
 <details>
-<summary>more little rabbit holes...</summary>
+<summary>more things to explore :3</summary>
 
 <br>
 
@@ -157,6 +158,3 @@ there's a little puppy making things she loves.
 <p align="center">
   <img src="assets/footer.svg" width="850" alt="Made with curiosity, love and a little chaos." />
 </p>
-
-<!-- No tracking pixels or external statistics services.
-     Just a little personal space on the internet. -->
